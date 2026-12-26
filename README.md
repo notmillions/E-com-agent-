@@ -1,14 +1,37 @@
 # AIE / VGE / SGE — Plan global
 
-**Vision 2026 · Projet 01 · Clos sans implémentation**
+**Vision 2026 · Projet 01 · Clos · Socle technique retrouvé, parcours commercial non démontré**
 
-La conception remonte à janvier–février 2026. Le projet s’est arrêté avant le développement. Le PRD et le plan de livraison ci-dessous reconstituent une piste de mise en œuvre à partir du périmètre connu. Aucun sprint n’a été exécuté.
+Le projet visait à transformer un signal social en contenu vidéo et en page Shopify sous contrôle humain. L’archive retrouvée contient le point de départ technique de l’application. Les étapes commerciales décrites dans le PRD restent à réaliser ou à documenter.
+
+## Ce que contient le dépôt
+
+| Emplacement | Contenu vérifiable |
+|---|---|
+| [workspace/app](workspace/app) | Une page d’accueil statique intitulée « ecom_aggs », une mise en page et les styles de base. |
+| [workspace/package.json](workspace/package.json) | Next.js 15, React 19, TypeScript, Tailwind et Vitest. Les versions déclarées utilisent des plages de compatibilité. |
+| [agents](agents) et [scripts](scripts) | Outils Python de sélection et d’évaluation des agents de développement et contrôle de la configuration MCP. |
+| [docs](docs) et [tasks](tasks) | Modèles de conception issus du générateur. Le [dossier de cadrage](docs/project-package.md) est daté du 13 juin 2026. Le [sprint](tasks/current-sprint.md) reste à renseigner. |
+
+## Examiner le socle web
+
+Depuis la racine du dépôt, avec Node.js et npm installés :
+
+```sh
+cd workspace
+npm install
+npm run dev
+```
+
+Ouvrir l’adresse locale affichée par Next.js. Le résultat attendu est une page d’accueil portant le nom du projet. Pour contrôler le code, lancer séparément `npm run typecheck`, `npm run lint`, `npm test` et `npm run build` dans ce même dossier. L’archive ne fournit pas de fichier de verrouillage npm. Le [test existant](workspace/tests/smoke.test.ts) vérifie seulement que Vitest peut exécuter une assertion vraie.
+
+Les fichiers du générateur et les modèles sont conservés pour retracer le point de départ. Le PRD et les sprints qui suivent sont des propositions de reprise.
 
 [Retour d’expérience](02-post-mortem.md) · [Journal des décisions](03-journal-de-bord.md)
 
 ## Contexte retrouvé dans les bilans
 
-Le bilan du 10 octobre décrit un projet d’e-commerce automatisé nommé AIE. Il associe les agents au Data Core, à Notion, à Shopify et à la génération de contenus. Le registre de décembre précise les éléments du parcours : repérage sur les réseaux sociaux, classement, génération vidéo et page de vente, avec une personne responsable de la validation. Le porteur a ensuite confirmé que le projet s’était arrêté à la conception.
+Le bilan du 10 octobre décrit un projet d’e-commerce automatisé nommé AIE. Il associe les agents au Data Core, à Notion, à Shopify et à la génération de contenus. Le registre de décembre précise les éléments du parcours : repérage sur les réseaux sociaux, classement, génération vidéo et page de vente, avec une personne responsable de la validation. La découverte du socle web précise le bilan initial. Aucun raccordement de ces composants métier n’a été retrouvé dans le code examiné.
 
 Les sources consultées ne donnent pas la signification précise des trois sigles, la répartition des rôles entre agents ni les règles de classement. Le plan ci-dessous propose des choix pour ces points encore ouverts. [Voir les sources et leurs limites](03-journal-de-bord.md#sources-de-larchive).
 

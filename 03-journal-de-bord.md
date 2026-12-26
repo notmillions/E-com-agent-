@@ -1,6 +1,6 @@
 # Journal de bord — AIE / VGE / SGE
 
-**Vision 2026 · ID 01 · Clôture définitive sans implémentation**
+**Vision 2026 · ID 01 · Projet clos · Archive technique retrouvée**
 
 Ce journal rassemble les décisions et propositions retrouvées dans le registre, la synthèse de clôture et les échanges disponibles. Les conversations de conception ne sont pas toutes accessibles. Les choix de janvier–février sont regroupés par période, sans leur attribuer un ordre précis.
 
@@ -29,9 +29,17 @@ Le bilan rattache explicitement AIE à l’e-commerce automatisé et mentionne l
 
 ## Décembre 2026 · Décision finale du porteur
 
-Le porteur confirme que le projet a été clos sans aucune implémentation. Cette confirmation remplace la proposition de pause. La date effective de l’arrêt et sa cause précise ne sont pas documentées.
+Lors du premier bilan, le porteur indique que le projet a été clos sans implémentation. La découverte ultérieure du code précise ce constat. Cette confirmation remplace la proposition de pause. La date effective de l’arrêt et sa cause précise ne sont pas documentées.
 
 Le porteur demande de conserver trois documents Markdown en local et sur GitHub. Il confirme le dépôt public vide [E-com-agent-](https://github.com/notmillions/E-com-agent-) avec tiret final. Il demande aussi d’appliquer le même format aux autres projets clos sans implémentation, dans l’ordre du registre.
+
+## Après la clôture · Redécouverte de ecom-aggs
+
+Le porteur retrouve le dossier source et demande sa publication. Le fichier [project-package.md](docs/project-package.md) porte la date du 13 juin 2026. Cette date renseigne la génération du dossier. Elle ne permet pas de dater la fin du projet.
+
+La [page web](workspace/app/page.tsx) et les outils Python attestent un début technique. Les fichiers de sprint et de cadrage comportent encore des champs à remplir. Aucun historique Git ne figure dans la copie reçue. Le premier commit d’import documente la récupération du code, sans reconstituer artificiellement des commits de juin.
+
+**Décision révisée :** conserver le statut clos, archiver le socle généré et distinguer les fonctionnalités envisagées du code retrouvé. Les caches Python, les sessions de travail, les journaux du générateur et la configuration locale de l’éditeur restent hors du dépôt public.
 
 ## Règle de clôture réutilisable
 
