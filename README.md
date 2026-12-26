@@ -6,6 +6,12 @@ La conception remonte à janvier–février 2026. Le projet s’est arrêté ava
 
 [Retour d’expérience](02-post-mortem.md) · [Journal des décisions](03-journal-de-bord.md)
 
+## Contexte retrouvé dans les bilans
+
+Le bilan du 10 octobre décrit un projet d’e-commerce automatisé nommé AIE. Il associe les agents au Data Core, à Notion, à Shopify et à la génération de contenus. Le registre de décembre précise les éléments du parcours : repérage sur les réseaux sociaux, classement, génération vidéo et page de vente, avec une personne responsable de la validation. Le porteur a ensuite confirmé que le projet s’était arrêté à la conception.
+
+Les sources consultées ne donnent pas la signification précise des trois sigles, la répartition des rôles entre agents ni les règles de classement. Le plan ci-dessous propose des choix pour ces points encore ouverts. [Voir les sources et leurs limites](03-journal-de-bord.md#sources-de-larchive).
+
 ## Problématique
 
 Un signal repéré sur les réseaux sociaux peut donner une idée de produit. Entre cette observation et une page de vente, il faut retrouver la source, juger la pertinence de l’idée, rédiger une offre et préparer des contenus cohérents. Si chaque étape utilise un support différent, comment vérifier que la page et la vidéo correspondent bien à ce qu’une personne a approuvé ?

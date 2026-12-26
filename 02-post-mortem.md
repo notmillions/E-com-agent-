@@ -8,6 +8,10 @@ Le dossier décrit comment repérer un signal, le classer, faire intervenir une 
 
 Les sources disponibles ne précisent pas pourquoi le développement n’a pas commencé. Elles ne permettent pas d’attribuer l’arrêt à un problème technique, au budget ou à une personne. Les erreurs ci-dessous concernent le cadrage que l’on peut relire aujourd’hui.
 
+## Comment lire les bilans successifs
+
+En octobre, le bilan indiquait que le concept et le parcours étaient définis, avec une exécution complète non confirmée. En décembre, le registre demandait encore de vérifier si un test avait eu lieu. La confirmation finale du porteur permet de trancher : le projet n’a jamais été implémenté. Le délai entre ces constats montre l’intérêt de consigner séparément la dernière décision de conception, le premier essai et la décision d’arrêt.
+
 ## Erreurs de cadrage et leçons
 
 ### 1. Avoir détaillé plusieurs intégrations avant d’établir l’utilité d’une fiche

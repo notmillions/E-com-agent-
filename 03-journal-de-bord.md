@@ -17,6 +17,10 @@ Ce journal rassemble les décisions et propositions retrouvées dans le registre
 
 Source : registre Vision 2026, ligne 01. Le niveau de preuve indiqué est « Conversation ». Les six éléments décrivent le périmètre envisagé.
 
+## 10 octobre 2026 · Bilan des projets 2026
+
+Le bilan rattache explicitement AIE à l’e-commerce automatisé et mentionne les agents, le Data Core, Notion, Shopify et la génération de contenus. Il indique que le parcours a été défini, sans confirmer son exécution. Cette mention est une synthèse rétrospective. Elle ne permet pas de dater les choix techniques individuels.
+
 ## Décembre 2026 · Relecture de clôture
 
 - **Registre, état au 6 décembre.** Le projet est classé en conception. Le registre propose d’archiver l’architecture, de définir un test complet et d’arbitrer entre GO et pause.
@@ -47,3 +51,11 @@ Distinguer les travaux réalisés des scénarios de reprise. Conserver les trois
 - Échange de clôture avec le porteur du projet, confirmation du statut et de la destination GitHub.
 
 [Plan global](README.md) · [Post-mortem](02-post-mortem.md)
+
+### Vérification des conversations
+
+- **Bilan des projets 2026**, 10 octobre 2026. La rubrique sur l’e-commerce automatisé confirme le périmètre d’AIE.
+- **Préparer la clôture annuelle**, décembre 2026. Les échanges reprennent le classement en conception et le regroupement des trois sigles.
+- **Importer données d’un autre compte**, 15 mars 2026. Ce fil indique qu’un export en trois parties a été reçu. Les pièces jointes ne sont pas lisibles depuis cette session. Cette référence renseigne la provenance de l’historique uniquement.
+
+Aucun fil original de janvier ou février 2026 n’apparaît dans l’historique accessible, archives comprises. Le contenu des échanges de conception reste à vérifier sur l’export original. Les trois fils ci-dessus sont postérieurs à la conception.
